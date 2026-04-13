@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { reportsApi } from '@/lib/api'
 import { useStoreState } from '@/store/useStore'
-import { formatCurrency, formatDate } from '@/lib/utils'
+import { formatCurrency } from '@/lib/utils'
 import {
   ResponsiveContainer, BarChart, Bar, XAxis, YAxis,
   Tooltip, CartesianGrid, PieChart, Pie, Cell, Legend
